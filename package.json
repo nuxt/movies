@@ -4,7 +4,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "^24.0.0",
+      "version": "^24.15.0",
       "onFail": "download"
     },
     "packageManager": {
@@ -40,12 +40,12 @@
     "@iconify-json/ph": "^1.2.2",
     "@iconify-json/simple-icons": "^1.2.94",
     "@iconify-json/twemoji": "^1.2.5",
-    "@nuxt/image": "^2.1.0",
-    "@nuxt/test-utils": "^4.2.0",
+    "@nuxt/image": "^2.2.1",
+    "@nuxt/test-utils": "^4.5.0",
     "@nuxtjs/color-mode": "^4.0.1",
-    "@nuxtjs/i18n": "^10.6.0",
+    "@nuxtjs/i18n": "^10.8.0",
     "@playwright/test": "^1.62.1",
-    "@unocss/nuxt": "^66.9.2",
+    "@unocss/nuxt": "^66.14.0",
     "@vitest/coverage-v8": "4.1.11",
     "@vitest/ui": "^4.1.11",
     "@vue/test-utils": "^2.5.0",
@@ -54,12 +54,16 @@
     "eslint": "^10.9.1",
     "happy-dom": "^21.0.4",
     "lru-cache": "^11.5.2",
-    "nuxt": "^4.6.4",
+    "nitro": "3.0.261211-rc",
+    "nuxt": "5.0.0-alpha.0",
     "ohash": "^2.0.12",
     "oxc-parser": "^0.148.0",
     "playwright-core": "^1.62.1",
     "typescript": "^6.0.2",
+    "unocss": "^66.14.0",
     "vitest": "^4.1.11",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1",
     "vue-tsc": "^3.3.11"
   }
 }
