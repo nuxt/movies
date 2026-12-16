@@ -4,10 +4,6 @@ const apiBaseUrl = 'https://movies-proxy.vercel.app'
 export default defineNuxtConfig({
   modules: ['@vueuse/nuxt', '@unocss/nuxt', '@nuxt/image', '@nuxtjs/i18n', '@nuxtjs/html-validator'],
 
-  future: {
-    compatibilityVersion: 5,
-  },
-
   typescript: {
     appTsConfig: {
       exclude: ['../proxy/**'],
@@ -16,9 +12,6 @@ export default defineNuxtConfig({
 
   experimental: {
     prefetchPreloadTags: true,
-    early404: true,
-    // `@nuxt/image` server utils still import `useRuntimeConfig` from `#imports`
-    nitroAutoImports: true,
   },
 
   routeRules: {
