@@ -46,6 +46,7 @@
     "@nuxtjs/i18n": "^10.8.0",
     "@playwright/test": "^1.62.1",
     "@unocss/nuxt": "^66.14.0",
+    "@unocss/reset": "^66.14.0",
     "@vitest/coverage-v8": "4.1.11",
     "@vitest/ui": "^4.1.11",
     "@vue/test-utils": "^2.5.0",
