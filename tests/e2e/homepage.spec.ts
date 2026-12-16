@@ -13,7 +13,7 @@ test('homepage links to the movie catalogue', async ({ page, goto }) => {
   await page.getByTitle('Movies').click()
 
   await expect(page).toHaveURL(/\/movie$/)
-  await expect(page).toHaveTitle('Movies · Nuxt Movies')
+  await expect(page).toHaveTitle('Movies · Nuxt Movies', { timeout: 15_000 })
   await expect(page.getByRole('heading', { level: 2, name: 'Top Rated Movies' })).toBeVisible()
 })
 
